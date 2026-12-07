@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "sources": {
   "restcountries": {
    "ok": false,
@@ -7,11 +7,11 @@
   },
   "worldbank:pop": {
    "ok": true,
-   "n": 1728
+   "n": 144
   },
   "worldbank:gdp": {
    "ok": true,
-   "n": 1693
+   "n": 143
   },
   "worldbank:life": {
    "ok": true,
@@ -36,14 +36,14 @@
  },
  "countries": {
   "ru": {
-   "pop": 144.2372,
+   "pop": 143.5133,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 2059.2,
+   "gdp": 2561.3,
    "life": 73.4,
    "forest": 50.8,
    "capital": "Москва",
@@ -62,14 +62,14 @@
    "lng": 37.618
   },
   "us": {
-   "pop": 319.2576,
+   "pop": 341.7849,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 17608.1,
+   "gdp": 30769.7,
    "life": 78.9,
    "forest": 33.8,
    "capital": "Вашингтон",
@@ -88,14 +88,14 @@
    "lng": -77.037
   },
   "cn": {
-   "pop": 1371.86,
+   "pop": 1406.585,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 10674.5,
+   "gdp": 19498,
    "life": 78,
    "forest": 24,
    "capital": "Пекин",
@@ -108,20 +108,20 @@
     "ru": "Китай, официальное название — Китайская Народная Республика, сокращённо — КНР — государство в Восточной Азии. Поэтическое название — Поднебесная.",
     "en": "China, officially the People's Republic of China, is a country in East Asia. It is divided into 33 province-level divisions, including two special administrative regions."
    },
-   "elo": 1354,
+   "elo": 1355,
    "eloRank": 114,
    "lat": 39.904,
    "lng": 116.408
   },
   "jp": {
-   "pop": 127.276,
+   "pop": 123.3667,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 4985.8,
+   "gdp": 4435.2,
    "life": 84,
    "forest": 68.3,
    "capital": "Токио",
@@ -140,14 +140,14 @@
    "lng": 139.692
   },
   "br": {
-   "pop": 200.0851,
+   "pop": 212.8124,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 2456,
+   "gdp": 2279.9,
    "life": 76,
    "forest": 58.5,
    "capital": "Бразилиа",
@@ -166,14 +166,14 @@
    "lng": -47.883
   },
   "in": {
-   "pop": 1312.2772,
+   "pop": 1463.8655,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 2039.1,
+   "gdp": 3956.1,
    "life": 72.2,
    "forest": 24.4,
    "capital": "Нью-Дели",
@@ -192,14 +192,14 @@
    "lng": 77.209
   },
   "de": {
-   "pop": 80.9825,
+   "pop": 83.4912,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 3964.9,
+   "gdp": 5050.9,
    "life": 80.8,
    "forest": 32.8,
    "capital": "Берлин",
@@ -218,14 +218,14 @@
    "lng": 13.383
   },
   "fr": {
-   "pop": 66.3121,
+   "pop": 68.7203,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 2861.2,
+   "gdp": 3366.3,
    "life": 83,
    "forest": 32.9,
    "capital": "Париж",
@@ -244,14 +244,14 @@
    "lng": 2.352
   },
   "it": {
-   "pop": 60.3207,
+   "pop": 58.9157,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 2173.3,
+   "gdp": 2551.6,
    "life": 84,
    "forest": 31.8,
    "capital": "Рим",
@@ -270,14 +270,14 @@
    "lng": 12.483
   },
   "gb": {
-   "pop": 64.619,
+   "pop": 69.487,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 3085.4,
+   "gdp": 4002.6,
    "life": 81.4,
    "forest": 13.5,
    "capital": "Лондон",
@@ -296,14 +296,14 @@
    "lng": -0.127
   },
   "es": {
-   "pop": 46.4607,
+   "pop": 49.3551,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 1380.2,
+   "gdp": 1906.5,
    "life": 83.9,
    "forest": 38.2,
    "capital": "Мадрид",
@@ -322,14 +322,14 @@
    "lng": -3.703
   },
   "ca": {
-   "pop": 35.4341,
+   "pop": 41.6517,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 1805.8,
+   "gdp": 2319.9,
    "life": 82.1,
    "forest": 42,
    "capital": "Оттава",
@@ -348,14 +348,14 @@
    "lng": -75.695
   },
   "mx": {
-   "pop": 119.7843,
+   "pop": 131.9469,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 1364.5,
+   "gdp": 1832.6,
    "life": 75.3,
    "forest": 34.2,
    "capital": "Мехико",
@@ -374,14 +374,14 @@
    "lng": -99.136
   },
   "eg": {
-   "pop": 97.5287,
+   "pop": 118.366,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 305.6,
+   "gdp": 365.3,
    "life": 71.8,
    "forest": 0,
    "capital": "Каир",
@@ -400,14 +400,14 @@
    "lng": 31.236
   },
   "au": {
-   "pop": 23.4757,
+   "pop": 27.6144,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 1474.7,
+   "gdp": 1798.5,
    "life": 83.1,
    "forest": 17.4,
    "capital": "Канберра",
@@ -420,20 +420,20 @@
     "ru": "Австралия, официальная форма — Австралийский Союз — государство в Южном полушарии, занимающее одноимённый материк, остров Тасмания и несколько других островов Индийского и Тихого океанов; является шестым государством по площади в мире.",
     "en": "Australia, officially the Commonwealth of Australia, is a country comprising the mainland of the Australian continent, the island of Tasmania and numerous smaller islands."
    },
-   "elo": 1772,
+   "elo": 1773,
    "eloRank": 28,
    "lat": -35.293,
    "lng": 149.127
   },
   "kr": {
-   "pop": 50.7467,
+   "pop": 51.6846,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 1556.3,
+   "gdp": 1872.4,
    "life": 83.6,
    "forest": 64.4,
    "capital": "Сеул",
@@ -452,14 +452,14 @@
    "lng": 126.99
   },
   "ch": {
-   "pop": 8.1886,
+   "pop": 9.0924,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 741.2,
+   "gdp": 1043.5,
    "life": 84.4,
    "forest": 32,
    "capital": "Берн",
@@ -478,14 +478,14 @@
    "lng": 7.447
   },
   "tr": {
-   "pop": 77.1819,
+   "pop": 85.8786,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 942.3,
+   "gdp": 1597.3,
    "life": 77.4,
    "forest": 29.5,
    "capital": "Анкара",
@@ -504,14 +504,14 @@
    "lng": 32.839
   },
   "kz": {
-   "pop": 17.8163,
+   "pop": 20.8438,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 221.4,
+   "gdp": 306.2,
    "life": 74.5,
    "forest": 1.3,
    "capital": "Астана",
@@ -530,14 +530,14 @@
    "lng": 71.433
   },
   "ar": {
-   "pop": 43.0241,
+   "pop": 45.8514,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 526.3,
+   "gdp": 683.1,
    "life": 77.5,
    "forest": 17.1,
    "capital": "Буэнос-Айрес",
@@ -556,14 +556,14 @@
    "lng": -58.382
   },
   "ng": {
-   "pop": 185.8969,
+   "pop": 237.5278,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 574.2,
+   "gdp": 290.8,
    "life": 54.6,
    "forest": 18.9,
    "capital": "Абуджа",
@@ -582,14 +582,14 @@
    "lng": 7.491
   },
   "gr": {
-   "pop": 10.8924,
+   "pop": 10.414,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 233.9,
+   "gdp": 280.6,
    "life": 81.8,
    "forest": 36.9,
    "capital": "Афины",
@@ -608,14 +608,14 @@
    "lng": 23.728
   },
   "nl": {
-   "pop": 16.865,
+   "pop": 18.0876,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 901.6,
+   "gdp": 1332.8,
    "life": 82,
    "forest": 11,
    "capital": "Амстердам",
@@ -634,14 +634,14 @@
    "lng": 4.883
   },
   "pt": {
-   "pop": 10.4011,
+   "pop": 10.8049,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 230.1,
+   "gdp": 346.6,
    "life": 82.4,
    "forest": 36.6,
    "capital": "Лиссабон",
@@ -660,14 +660,14 @@
    "lng": -9.139
   },
   "pl": {
-   "pop": 38.0117,
+   "pop": 36.4359,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 542.1,
+   "gdp": 1035.5,
    "life": 78.4,
    "forest": 31,
    "capital": "Варшава",
@@ -686,14 +686,14 @@
    "lng": 21.011
   },
   "fi": {
-   "pop": 5.4615,
+   "pop": 5.6464,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 273.5,
+   "gdp": 317,
    "life": 82.3,
    "forest": 74.2,
    "capital": "Хельсинки",
@@ -712,14 +712,14 @@
    "lng": 24.938
   },
   "no": {
-   "pop": 5.1372,
+   "pop": 5.6109,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 515.8,
+   "gdp": 530.8,
    "life": 83.2,
    "forest": 33.2,
    "capital": "Осло",
@@ -738,14 +738,14 @@
    "lng": 10.739
   },
   "is": {
-   "pop": 0.3274,
+   "pop": 0.3924,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 18.1,
+   "gdp": 38.6,
    "life": 82.8,
    "forest": 0.6,
    "capital": "Рейкьявик",
@@ -764,14 +764,14 @@
    "lng": -21.935
   },
   "ie": {
-   "pop": 4.6577,
+   "pop": 5.4844,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 266.5,
+   "gdp": 721.7,
    "life": 83,
    "forest": 12,
    "capital": "Дублин",
@@ -790,14 +790,14 @@
    "lng": -6.26
   },
   "se": {
-   "pop": 9.6961,
+   "pop": 10.5966,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 577.7,
+   "gdp": 669,
    "life": 84.1,
    "forest": 68.6,
    "capital": "Стокгольм",
@@ -816,14 +816,14 @@
    "lng": 18.069
   },
   "vn": {
-   "pop": 91.6796,
+   "pop": 101.5985,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 233.5,
+   "gdp": 514.7,
    "life": 74.7,
    "forest": 47.1,
    "capital": "Ханой",
@@ -842,14 +842,14 @@
    "lng": 105.841
   },
   "th": {
-   "pop": 70.2164,
+   "pop": 71.6199,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 407.3,
+   "gdp": 577,
    "life": 76.6,
    "forest": 38.7,
    "capital": "Бангкок",
@@ -868,14 +868,14 @@
    "lng": 100.517
   },
   "id": {
-   "pop": 258.8774,
+   "pop": 285.7212,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 890.8,
+   "gdp": 1445.6,
    "life": 71.3,
    "forest": 50.7,
    "capital": "Джакарта",
@@ -894,17 +894,17 @@
    "lng": 106.827
   },
   "za": {
-   "pop": 55.5948,
+   "pop": 64.7473,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 381.2,
+   "gdp": 427.2,
    "life": 66.3,
    "forest": 18.8,
-   "capital": "Претория",
+   "capital": "Кейптаун",
    "peak": 3450,
    "peakRu": "Мафади",
    "peakEn": "Mafadi",
@@ -914,20 +914,20 @@
     "ru": "Южно-Африканская Республика — государство на юге Африки. На севере граничит с Намибией, Ботсваной и Зимбабве, на северо-востоке — с Мозамбиком и Эсватини. Внутри территории ЮАР находится государство-анклав Лесото.",
     "en": "South Africa, officially the Republic of South Africa, is the southernmost country in Africa."
    },
-   "elo": 1593,
+   "elo": 1592,
    "eloRank": 64,
-   "lat": -25.746,
-   "lng": 28.188
+   "lat": -33.925,
+   "lng": 18.424
   },
   "ke": {
-   "pop": 46.0514,
+   "pop": 57.5325,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 68.3,
+   "gdp": 135.9,
    "life": 63.8,
    "forest": 6.6,
    "capital": "Найроби",
@@ -946,14 +946,14 @@
    "lng": 36.817
   },
   "jm": {
-   "pop": 2.7937,
+   "pop": 2.8371,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 13.9,
+   "gdp": 22.7,
    "life": 71.6,
    "forest": 56.5,
    "capital": "Кингстон",
@@ -972,14 +972,14 @@
    "lng": -76.793
   },
   "cl": {
-   "pop": 17.8642,
+   "pop": 19.8599,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 259.6,
+   "gdp": 357.4,
    "life": 81.4,
    "forest": 24.5,
    "capital": "Сантьяго",
@@ -998,20 +998,20 @@
    "lng": -70.65
   },
   "co": {
-   "pop": 46.5654,
+   "pop": 53.4256,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 381.2,
+   "gdp": 457.4,
    "life": 77.9,
    "forest": 53.7,
    "capital": "Богота",
    "peak": 5775,
-   "peakRu": "Кристобаль-Колон",
-   "peakEn": "Pico Cristóbal Colón",
+   "peakRu": "Пик Симона Боливара",
+   "peakEn": "Pico Simón Bolívar",
    "wikiRu": "Колумбия",
    "wikiEn": "Colombia",
    "wiki": {
@@ -1024,14 +1024,14 @@
    "lng": -74.082
   },
   "cu": {
-   "pop": 11.2858,
+   "pop": 10.9372,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2020,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 80.7,
+   "gdp": 107.4,
    "life": 78.3,
    "forest": 34.9,
    "capital": "Гавана",
@@ -1050,14 +1050,14 @@
    "lng": -82.359
   },
   "nz": {
-   "pop": 4.5165,
+   "pop": 5.3247,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 201.4,
+   "gdp": 264.1,
    "life": 82,
    "forest": 38.9,
    "capital": "Веллингтон",
@@ -1068,7 +1068,7 @@
    "wikiEn": "New_Zealand",
    "wiki": {
     "ru": "Новая Зеландия — государство в Полинезии. Население, по итогам официальной переписи 2018 года, составляет около 4,7 миллиона человек, территория — 268 680 км², по обоим этим показателям является крупнейшей страной Океании.",
-    "en": "New Zealand,, is an island country in the southwestern Pacific Ocean. It comprises two main landmasses—the North Island and the South Island —and over 700 smaller islands."
+    "en": "New Zealand is an island country in the southwestern Pacific Ocean. It comprises two main landmasses—the North Island and the South Island —and over 700 smaller islands."
    },
    "elo": 1563,
    "eloRank": 71,
@@ -1076,14 +1076,14 @@
    "lng": 174.777
   },
   "al": {
-   "pop": 2.7738,
+   "pop": 2.3496,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 13.3,
+   "gdp": 30.5,
    "life": 79.8,
    "forest": 34.3,
    "capital": "Тирана",
@@ -1102,14 +1102,14 @@
    "lng": 19.818
   },
   "ad": {
-   "pop": 0.0737,
+   "pop": 0.0829,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 3.272,
+   "gdp": 4.501,
    "life": 84.2,
    "forest": 38.9,
    "capital": "Андорра-ла-Велья",
@@ -1120,7 +1120,7 @@
    "wikiEn": "Andorra",
    "wiki": {
     "ru": "Андорра, полное официальное название — Княжество Андорра — княжество, одно из карликовых государств Европы, не имеющее выхода к морю и расположенное в восточных Пиренеях между Францией и Испанией, ассоциированное с ними, но не входящее в ЕС.",
-    "en": "Andorra, officially the Principality of Andorra, is a landlocked country on the Iberian Peninsula, in the eastern Pyrenees in southwestern Europe, bordered by France to the north and Spain to the south."
+    "en": "Andorra, officially the Principality of Andorra, is a landlocked country on the Iberian Peninsula. It is located in the eastern Pyrenees in southwestern Europe and is bordered by France to the north and Spain to the south."
    },
    "elo": 1067,
    "eloRank": 177,
@@ -1128,14 +1128,14 @@
    "lng": 1.522
   },
   "at": {
-   "pop": 8.5464,
+   "pop": 9.2082,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 438.6,
+   "gdp": 579.5,
    "life": 82,
    "forest": 47.3,
    "capital": "Вена",
@@ -1154,14 +1154,14 @@
    "lng": 16.372
   },
   "by": {
-   "pop": 9.4485,
+   "pop": 9.086,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 78.8,
+   "gdp": 93.4,
    "life": 74.4,
    "forest": 44.1,
    "capital": "Минск",
@@ -1180,14 +1180,14 @@
    "lng": 27.562
   },
   "be": {
-   "pop": 11.2091,
+   "pop": 11.9418,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 538,
+   "gdp": 725.5,
    "life": 82.3,
    "forest": 22,
    "capital": "Брюссель",
@@ -1206,14 +1206,14 @@
    "lng": 4.352
   },
   "ba": {
-   "pop": 3.5648,
+   "pop": 3.1401,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 18.6,
+   "gdp": 32.6,
    "life": 78,
    "forest": 42.2,
    "capital": "Сараево",
@@ -1232,14 +1232,14 @@
    "lng": 18.413
   },
   "bg": {
-   "pop": 7.0736,
+   "pop": 6.4333,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 57.1,
+   "gdp": 130.8,
    "life": 75.8,
    "forest": 36.4,
    "capital": "София",
@@ -1250,7 +1250,7 @@
    "wikiEn": "Bulgaria",
    "wiki": {
     "ru": "Болгария, официально — Республика Болгария — государство в Юго-Восточной Европе, в восточной части Балканского полуострова, занимающее 22 % его площади. Население составляет 6 447 710 чел., а территория — 110 993 км².",
-    "en": "Bulgaria, officially the Republic of Bulgaria, is a country in Southeastern Europe. It is situated on the eastern portion of the Balkans directly south of the Danube river and west of the Black Sea."
+    "en": "Bulgaria, officially the Republic of Bulgaria, is a country in Southeastern Europe."
    },
    "elo": 1401,
    "eloRank": 101,
@@ -1258,14 +1258,14 @@
    "lng": 23.322
   },
   "hr": {
-   "pop": 4.2016,
+   "pop": 3.8762,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 59.6,
+   "gdp": 105.1,
    "life": 78.9,
    "forest": 34.8,
    "capital": "Загреб",
@@ -1284,14 +1284,14 @@
    "lng": 15.977
   },
   "cy": {
-   "pop": 1.2018,
+   "pop": 1.3708,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 23.2,
+   "gdp": 41.2,
    "life": 81.8,
    "forest": 18.6,
    "capital": "Никосия",
@@ -1310,14 +1310,14 @@
    "lng": 33.365
   },
   "cz": {
-   "pop": 10.5253,
+   "pop": 10.8869,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 210.9,
+   "gdp": 391,
    "life": 80,
    "forest": 38.4,
    "capital": "Прага",
@@ -1336,14 +1336,14 @@
    "lng": 14.421
   },
   "dk": {
-   "pop": 5.6435,
+   "pop": 6.0092,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 352.8,
+   "gdp": 462.5,
    "life": 82.3,
    "forest": 16,
    "capital": "Копенгаген",
@@ -1362,14 +1362,14 @@
    "lng": 12.569
   },
   "ee": {
-   "pop": 1.3145,
+   "pop": 1.3665,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 27.1,
+   "gdp": 47,
    "life": 79.3,
    "forest": 57.2,
    "capital": "Таллин",
@@ -1388,14 +1388,14 @@
    "lng": 24.745
   },
   "hu": {
-   "pop": 9.833,
+   "pop": 9.5143,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 141.1,
+   "gdp": 246.5,
    "life": 76.7,
    "forest": 22.8,
    "capital": "Будапешт",
@@ -1414,14 +1414,14 @@
    "lng": 19.041
   },
   "lv": {
-   "pop": 1.9938,
+   "pop": 1.8478,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 30.3,
+   "gdp": 48.6,
    "life": 76.4,
    "forest": 55.6,
    "capital": "Рига",
@@ -1440,14 +1440,14 @@
    "lng": 24.107
   },
   "li": {
-   "pop": 0.0372,
+   "pop": 0.041,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2024,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 6.658,
+   "gdp": 8.906,
    "life": 84.2,
    "forest": 36.8,
    "capital": "Вадуц",
@@ -1466,14 +1466,14 @@
    "lng": 9.522
   },
   "lt": {
-   "pop": 2.9373,
+   "pop": 2.8888,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 48.3,
+   "gdp": 95.2,
    "life": 77.2,
    "forest": 35.4,
    "capital": "Вильнюс",
@@ -1492,14 +1492,14 @@
    "lng": 25.28
   },
   "lu": {
-   "pop": 0.5563,
+   "pop": 0.687,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 68.8,
+   "gdp": 101.2,
    "life": 83.2,
    "forest": 34.5,
    "capital": "Люксембург",
@@ -1518,14 +1518,14 @@
    "lng": 6.13
   },
   "mt": {
-   "pop": 0.4335,
+   "pop": 0.5797,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 11.9,
+   "gdp": 27.8,
    "life": 83,
    "forest": 1.5,
    "capital": "Валлетта",
@@ -1544,14 +1544,14 @@
    "lng": 14.513
   },
   "md": {
-   "pop": 2.8578,
+   "pop": 2.3605,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 9.402,
+   "gdp": 20.4,
    "life": 71.3,
    "forest": 11.3,
    "capital": "Кишинёв",
@@ -1570,14 +1570,14 @@
    "lng": 28.835
   },
   "mc": {
-   "pop": 0.0361,
+   "pop": 0.0383,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2024,
     "life": 2024,
     "forest": 2023
    },
-   "gdp": 7.07,
+   "gdp": 11.1,
    "life": 86.5,
    "forest": 0,
    "capital": "Монако",
@@ -1596,14 +1596,14 @@
    "lng": 7.42
   },
   "me": {
-   "pop": 0.6237,
+   "pop": 0.6231,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 4.58,
+   "gdp": 9.233,
    "life": 77.9,
    "forest": 61.5,
    "capital": "Подгорица",
@@ -1616,20 +1616,20 @@
     "ru": "Черногория — государство в Юго-Восточной Европе, на Балканском полуострове. На юго-западе омывается Адриатическим морем.",
     "en": "Montenegro is a country in Southeastern Europe, on the Balkan Peninsula. Its 25 municipalities have a total population of 633,158 people in an area of 13,883 km2."
    },
-   "elo": 1525,
+   "elo": 1526,
    "eloRank": 76,
    "lat": 42.441,
    "lng": 19.263
   },
   "mk": {
-   "pop": 1.9176,
+   "pop": 1.8209,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 11.4,
+   "gdp": 19.1,
    "life": 76.6,
    "forest": 40.8,
    "capital": "Скопье",
@@ -1648,14 +1648,14 @@
    "eloRank": 81
   },
   "ro": {
-   "pop": 19.909,
+   "pop": 19.0203,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 199.7,
+   "gdp": 428.7,
    "life": 76.5,
    "forest": 30.2,
    "capital": "Бухарест",
@@ -1674,14 +1674,14 @@
    "lng": 26.098
   },
   "sm": {
-   "pop": 0.0327,
+   "pop": 0.0341,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2023,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 1.674,
+   "gdp": 2.027,
    "life": 85.8,
    "forest": 16.3,
    "capital": "Сан-Марино",
@@ -1700,14 +1700,14 @@
    "lng": 12.448
   },
   "rs": {
-   "pop": 7.1318,
+   "pop": 6.5491,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 49.1,
+   "gdp": 100,
    "life": 76,
    "forest": 39.2,
    "capital": "Белград",
@@ -1726,14 +1726,14 @@
    "lng": 20.457
   },
   "sk": {
-   "pop": 5.4186,
+   "pop": 5.4138,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 101.7,
+   "gdp": 154.5,
    "life": 78.4,
    "forest": 40.3,
    "capital": "Братислава",
@@ -1752,14 +1752,14 @@
    "lng": 17.109
   },
   "si": {
-   "pop": 2.062,
+   "pop": 2.131,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 49.5,
+   "gdp": 79.6,
    "life": 82.3,
    "forest": 61.8,
    "capital": "Любляна",
@@ -1778,14 +1778,14 @@
    "lng": 14.506
   },
   "ua": {
-   "pop": 45.9724,
+   "pop": 38.9804,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 133.5,
+   "gdp": 214.2,
    "life": 74.7,
    "forest": 17.3,
    "capital": "Киев",
@@ -1820,14 +1820,14 @@
    "lng": 12.453
   },
   "af": {
-   "pop": 32.7925,
+   "pop": 43.8441,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2024,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 20.5,
+   "gdp": 17.8,
    "life": 66.3,
    "forest": 1.9,
    "capital": "Кабул",
@@ -1846,14 +1846,14 @@
    "lng": 69.166
   },
   "am": {
-   "pop": 3.0138,
+   "pop": 3.0867,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 11.6,
+   "gdp": 29.2,
    "life": 78.3,
    "forest": 11.8,
    "capital": "Ереван",
@@ -1872,14 +1872,14 @@
    "lng": 44.514
   },
   "az": {
-   "pop": 9.5351,
+   "pop": 10.247,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 75.2,
+   "gdp": 75.9,
    "life": 74.6,
    "forest": 14.6,
    "capital": "Баку",
@@ -1898,14 +1898,14 @@
    "lng": 49.835
   },
   "bh": {
-   "pop": 1.3146,
+   "pop": 1.6004,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 34.8,
+   "gdp": 49,
    "life": 81.4,
    "forest": 4.9,
    "capital": "Манама",
@@ -1916,7 +1916,7 @@
    "wikiEn": "Bahrain",
    "wiki": {
     "ru": "Бахрейн, официальное название — Королевство Бахрейн — суверенное островное государство в Персидском заливе, расположенное на небольшом архипелаге, который состоит из 51 естественного и 33 искусственных островов, сосредоточенных вокруг острова Бахрейн, который составляет",
-    "en": "Bahrain, officially the Kingdom of Bahrain, is an island country in the eastern part of Arabian Peninsula in West Asia."
+    "en": "Bahrain, officially the Kingdom of Bahrain, is an island country east of the Arabian Peninsula in West Asia."
    },
    "elo": 1337,
    "eloRank": 124,
@@ -1924,14 +1924,14 @@
    "lng": 50.583
   },
   "bd": {
-   "pop": 157.9649,
+   "pop": 175.6869,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 172.9,
+   "gdp": 456.3,
    "life": 74.9,
    "forest": 14.4,
    "capital": "Дакка",
@@ -1950,14 +1950,14 @@
    "lng": 90.394
   },
   "bt": {
-   "pop": 0.7331,
+   "pop": 0.7967,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 2.089,
+   "gdp": 3.579,
    "life": 73.3,
    "forest": 70.4,
    "capital": "Тхимпху",
@@ -1968,7 +1968,7 @@
    "wikiEn": "Bhutan",
    "wiki": {
     "ru": "Бутан, официальное название — Королевство Бутан — государство в Южной Азии в Гималаях, расположенное между Индией и КНР.",
-    "en": "Bhutan, officially the Dragon Kingdom of Bhutan, is a landlocked country in South Asia, located in the Eastern Himalayas, bordering China's Tibet Autonomous Region to the north and northwest and India to the south and southeast."
+    "en": "Bhutan, officially the Kingdom of Bhutan, is a landlocked country in South Asia, located in the Eastern Himalayas, bordering China's Tibet Autonomous Region to the north and northwest and India to the south and southeast."
    },
    "elo": 629,
    "eloRank": 229,
@@ -1976,14 +1976,14 @@
    "lng": 89.634
   },
   "bn": {
-   "pop": 0.4168,
+   "pop": 0.4663,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 17.1,
+   "gdp": 15,
    "life": 75.5,
    "forest": 72.1,
    "capital": "Бандар-Сери-Бегаван",
@@ -2002,14 +2002,14 @@
    "lng": 114.917
   },
   "kh": {
-   "pop": 15.3968,
+   "pop": 17.848,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 22,
+   "gdp": 51.3,
    "life": 70.8,
    "forest": 37.6,
    "capital": "Пномпень",
@@ -2028,14 +2028,14 @@
    "lng": 104.921
   },
   "ge": {
-   "pop": 3.7194,
+   "pop": 3.9358,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 18,
+   "gdp": 38.1,
    "life": 74.7,
    "forest": 44.6,
    "capital": "Тбилиси",
@@ -2054,14 +2054,14 @@
    "lng": 44.793
   },
   "ir": {
-   "pop": 81.502,
+   "pop": 92.4177,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 462.3,
+   "gdp": 362.7,
    "life": 77.9,
    "forest": 6.6,
    "capital": "Тегеран",
@@ -2080,14 +2080,14 @@
    "lng": 51.39
   },
   "iq": {
-   "pop": 36.5501,
+   "pop": 47.0208,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 228.4,
+   "gdp": 254.4,
    "life": 72.4,
    "forest": 1.6,
    "capital": "Багдад",
@@ -2106,14 +2106,14 @@
    "lng": 44.366
   },
   "il": {
-   "pop": 8.2157,
+   "pop": 10.1228,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 314.4,
+   "gdp": 610.8,
    "life": 83.2,
    "forest": 6.8,
    "capital": "Иерусалим",
@@ -2132,14 +2132,14 @@
    "lng": 35.234
   },
   "jo": {
-   "pop": 8.7917,
+   "pop": 11.5207,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 40.5,
+   "gdp": 61.6,
    "life": 78,
    "forest": 0.8,
    "capital": "Амман",
@@ -2158,14 +2158,14 @@
    "lng": 35.933
   },
   "kw": {
-   "pop": 3.6659,
+   "pop": 4.8653,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 162.7,
+   "gdp": 157.2,
    "life": 84.6,
    "forest": 0.4,
    "capital": "Эль-Кувейт",
@@ -2184,14 +2184,14 @@
    "lng": 47.98
   },
   "kg": {
-   "pop": 5.9058,
+   "pop": 7.3431,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 7.468,
+   "gdp": 22.6,
    "life": 72.4,
    "forest": 6.5,
    "capital": "Бишкек",
@@ -2202,7 +2202,7 @@
    "wikiEn": "Kyrgyzstan",
    "wiki": {
     "ru": "Кыргызстан, или Киргизия, официально — Кыргызская Республика, — государство в Центральной Азии, расположенное в западной и центральной частях горной системы Тянь-Шань и на Памиро-Алае.",
-    "en": "Kyrgyzstan, officially the Kyrgyz Republic, formerly known as Kirghizia, is a landlocked country located in Central Asia, lying in the Tian Shan and Pamir mountain ranges."
+    "en": "Kyrgyzstan, officially the Kyrgyz Republic, and formerly known as Kirghizia, is a landlocked country located in Central Asia, lying in the Tian Shan and Pamir mountain ranges."
    },
    "elo": 1338,
    "eloRank": 121,
@@ -2210,14 +2210,14 @@
    "lng": 74.567
   },
   "la": {
-   "pop": 6.7032,
+   "pop": 7.873,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 13.3,
+   "gdp": 18.3,
    "life": 69.2,
    "forest": 56.6,
    "capital": "Вьентьян",
@@ -2236,14 +2236,14 @@
    "lng": 102.63
   },
   "lb": {
-   "pop": 6.347,
+   "pop": 5.8494,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2024,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 48.1,
+   "gdp": 26,
    "life": 77.9,
    "forest": 13.8,
    "capital": "Бейрут",
@@ -2262,14 +2262,14 @@
    "lng": 35.513
   },
   "my": {
-   "pop": 30.6961,
+   "pop": 35.9778,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 338.1,
+   "gdp": 472.2,
    "life": 76.8,
    "forest": 57.7,
    "capital": "Куала-Лумпур",
@@ -2288,14 +2288,14 @@
    "lng": 101.695
   },
   "mv": {
-   "pop": 0.4136,
+   "pop": 0.5297,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 3.697,
+   "gdp": 7.741,
    "life": 81.3,
    "forest": 12.5,
    "capital": "Мале",
@@ -2308,20 +2308,20 @@
     "ru": "Мальдивы, официальное название — Мальдивская Республика — островное государство в Южной Азии, располагающееся на скоплении атоллов к югу от полуострова Индостан на стыке Аравийского и Лаккадивского морей Индийского океана.",
     "en": "The Maldives, officially the Republic of Maldives, and historically known as the Maldive Islands, is an archipelagic country in South Asia, located in the Indian Ocean, near the southeastern boundary of the Arabian Sea."
    },
-   "elo": 765,
+   "elo": 766,
    "eloRank": 210,
    "lat": 4.175,
    "lng": 73.508
   },
   "mn": {
-   "pop": 2.9631,
+   "pop": 3.569,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 12.2,
+   "gdp": 25.4,
    "life": 72.4,
    "forest": 9.1,
    "capital": "Улан-Батор",
@@ -2340,14 +2340,14 @@
    "lng": 106.906
   },
   "mm": {
-   "pop": 50.6816,
+   "pop": 54.8506,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 65.5,
+   "gdp": 81.7,
    "life": 67.1,
    "forest": 42,
    "capital": "Нейпьидо",
@@ -2366,14 +2366,14 @@
    "lng": 96.115
   },
   "np": {
-   "pop": 27.6724,
+   "pop": 29.6181,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 22.7,
+   "gdp": 45.5,
    "life": 70.6,
    "forest": 43.6,
    "capital": "Катманду",
@@ -2392,9 +2392,9 @@
    "lng": 85.32
   },
   "kp": {
-   "pop": 25.4513,
+   "pop": 26.571,
    "year": {
-    "pop": 2014,
+    "pop": 2025,
     "life": 2024,
     "forest": 2024
    },
@@ -2416,14 +2416,14 @@
    "lng": 125.748
   },
   "om": {
-   "pop": 4.0024,
+   "pop": 5.4947,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 92.7,
+   "gdp": 109.6,
    "life": 80.2,
    "forest": 0,
    "capital": "Маскат",
@@ -2442,14 +2442,14 @@
    "lng": 58.592
   },
   "pk": {
-   "pop": 214.2646,
+   "pop": 255.2196,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 271.4,
+   "gdp": 407.3,
    "life": 67.8,
    "forest": 4.1,
    "capital": "Исламабад",
@@ -2462,20 +2462,20 @@
     "ru": "Пакистан, полное название — Исламская Республика Пакистан — государство в Южной Азии, образованное в результате раздела территории Британской Индии в 1947 году.",
     "en": "Pakistan, officially the Islamic Republic of Pakistan, is a country in South Asia. It is the fifth-most populous country, with a population of over 241."
    },
-   "elo": 944,
-   "eloRank": 195,
+   "elo": 945,
+   "eloRank": 194,
    "lat": 33.699,
    "lng": 73.037
   },
   "ph": {
-   "pop": 103.7671,
+   "pop": 116.787,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 297.5,
+   "gdp": 487.1,
    "life": 69.9,
    "forest": 24.8,
    "capital": "Манила",
@@ -2494,14 +2494,14 @@
    "lng": 120.977
   },
   "qa": {
-   "pop": 2.1517,
+   "pop": 2.9722,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 206.2,
+   "gdp": 215.6,
    "life": 82.5,
    "forest": 0.1,
    "capital": "Доха",
@@ -2520,14 +2520,14 @@
    "lng": 51.529
   },
   "sa": {
-   "pop": 28.3093,
+   "pop": 36.9736,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 787.2,
+   "gdp": 1276.9,
    "life": 79,
    "forest": 1.3,
    "capital": "Эр-Рияд",
@@ -2546,14 +2546,14 @@
    "lng": 46.715
   },
   "sg": {
-   "pop": 5.4697,
+   "pop": 6.1112,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 314.9,
+   "gdp": 603.9,
    "life": 83.3,
    "forest": 21.8,
    "capital": "Сингапур",
@@ -2572,14 +2572,14 @@
    "lng": 103.8
   },
   "lk": {
-   "pop": 20.778,
+   "pop": 21.756,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 82.5,
+   "gdp": 108.8,
    "life": 77.7,
    "forest": 34.4,
    "capital": "Шри-Джаяварденепура-Котте",
@@ -2598,14 +2598,14 @@
    "lng": 79.916
   },
   "sy": {
-   "pop": 20.2737,
+   "pop": 25.6204,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2022,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 21.5,
+   "gdp": 23.7,
    "life": 72.6,
    "forest": 2.9,
    "capital": "Дамаск",
@@ -2616,7 +2616,7 @@
    "wikiEn": "Syria",
    "wiki": {
     "ru": "Сирия, официально — Сирийская Арабская Республика — государство на Ближнем Востоке. Граничит с Ливаном и Израилем на юго-западе, с Иорданией на юге, с Ираком на востоке и с Турцией на севере. Омывается Средиземным морем на западе.",
-    "en": "Syria, officially the Syrian Arab Republic, is a country in West Asia located in the Eastern Mediterranean and the Levant."
+    "en": "Syria, officially the Syrian Arab Republic, is a country in West Asia, located in the Eastern Mediterranean and the Levant."
    },
    "elo": 1450,
    "eloRank": 91,
@@ -2624,14 +2624,14 @@
    "lng": 36.292
   },
   "tj": {
-   "pop": 8.4256,
+   "pop": 10.7867,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 9.113,
+   "gdp": 17.7,
    "life": 71.9,
    "forest": 3.1,
    "capital": "Душанбе",
@@ -2650,14 +2650,14 @@
    "lng": 68.786
   },
   "tl": {
-   "pop": 1.1819,
+   "pop": 1.4185,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 1.448,
+   "gdp": 1.902,
    "life": 67.9,
    "forest": 71,
    "capital": "Дили",
@@ -2670,20 +2670,20 @@
     "ru": "Восточный Тимор, или Тимор-Лешти, — государство в Юго-Восточной Азии. Занимает восточную часть острова Тимор, полуэксклав в западной его половине, а также небольшие острова Атауру и Жаку.",
     "en": "Timor-Leste, also known as East Timor, officially the Democratic Republic of Timor-Leste, is a country in Southeast Asia."
    },
-   "elo": 713,
+   "elo": 714,
    "eloRank": 218,
    "lat": -8.554,
    "lng": 125.578
   },
   "tm": {
-   "pop": 6.0753,
+   "pop": 7.6188,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 43.5,
+   "gdp": 49.8,
    "life": 70.2,
    "forest": 5,
    "capital": "Ашхабад",
@@ -2702,14 +2702,14 @@
    "lng": 58.383
   },
   "ae": {
-   "pop": 8.0594,
+   "pop": 11.5131,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2024,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 424.9,
+   "gdp": 552.3,
    "life": 83.1,
    "forest": 4.6,
    "capital": "Абу-Даби",
@@ -2728,14 +2728,14 @@
    "lng": 54.397
   },
   "uz": {
-   "pop": 30.223,
+   "pop": 37.0534,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 91.3,
+   "gdp": 147,
    "life": 72.5,
    "forest": 8.8,
    "capital": "Ташкент",
@@ -2746,7 +2746,7 @@
    "wikiEn": "Uzbekistan",
    "wiki": {
     "ru": "Узбекистан, официальное название — Республика Узбекистан — государство, расположенное в центральной части Средней Азии. Является нейтральным государством. Площадь — 448 924 км².",
-    "en": "Uzbekistan, officially the Republic of Uzbekistan, is a sovereign, doubly landlocked country located in Central Asia."
+    "en": "Uzbekistan, officially the Republic of Uzbekistan, is a country located in Central Asia. It is one of two doubly landlocked countries in the world, the other being Liechtenstein."
    },
    "elo": 1646,
    "eloRank": 57,
@@ -2754,14 +2754,14 @@
    "lng": 69.28
   },
   "ye": {
-   "pop": 30.2263,
+   "pop": 41.7739,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2018,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 43.2,
+   "gdp": 21.6,
    "life": 69.4,
    "forest": 1,
    "capital": "Аден",
@@ -2780,14 +2780,14 @@
    "lng": 45.033
   },
   "ps": {
-   "pop": 4.1734,
+   "pop": 5.4136,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 14,
+   "gdp": 17.2,
    "life": 69.2,
    "forest": 1.8,
    "capital": "Восточный Иерусалим",
@@ -2806,14 +2806,14 @@
    "lng": 35.234
   },
   "fj": {
-   "pop": 0.9176,
+   "pop": 0.9332,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 4.857,
+   "gdp": 6.198,
    "life": 67.5,
    "forest": 61.7,
    "capital": "Сува",
@@ -2832,14 +2832,14 @@
    "lng": 178.44
   },
   "ki": {
-   "pop": 0.1153,
+   "pop": 0.1365,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 0.2,
+   "gdp": 0.349,
    "life": 66.6,
    "forest": 1.3,
    "capital": "Южная Тарава",
@@ -2858,14 +2858,14 @@
    "lng": 172.967
   },
   "mh": {
-   "pop": 0.0498,
+   "pop": 0.0363,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 0.186,
+   "gdp": 0.308,
    "life": 67.1,
    "forest": 53.6,
    "capital": "Маджуро",
@@ -2884,14 +2884,14 @@
    "lng": 171.38
   },
   "fm": {
-   "pop": 0.1084,
+   "pop": 0.1137,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 0.316,
+   "gdp": 0.502,
    "life": 67.4,
    "forest": 92.1,
    "capital": "Паликир",
@@ -2904,20 +2904,20 @@
     "ru": "Федеративные Штаты Микронезии, иногда просто Микронезия — государство в Океании, расположенное на Каролинских островах, к северу от берегов Новой Гвинеи, в Микронезии.",
     "en": "The Federated States of Micronesia, or simply Micronesia, is an island country in Micronesia, a region of Oceania."
    },
-   "elo": 564,
+   "elo": 563,
    "eloRank": 235,
    "lat": 6.918,
    "lng": 158.185
   },
   "nr": {
-   "pop": 0.0107,
+   "pop": 0.012,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2023
    },
-   "gdp": 0.099,
+   "gdp": 0.176,
    "life": 62.3,
    "forest": 0,
    "capital": "Ярен",
@@ -2928,7 +2928,7 @@
    "wikiEn": "Nauru",
    "wiki": {
     "ru": "Науру, официально — Наоэро, официальное название — Республика Наоэро, — островное государство в Микронезии, в западной части Тихого океана.",
-    "en": "Nauru, also known by its native name Naoero and officially as the Republic of Naoero, is an island country in Oceania, in the South Pacific Ocean."
+    "en": "Nauru, also referred to in English by its native name Naoero and officially as the Republic of Naoero, is an island country in Oceania, in the South Pacific Ocean."
    },
    "lat": -0.548,
    "lng": 166.921
@@ -2936,12 +2936,12 @@
   "pw": {
    "pop": 0.0177,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 0.245,
+   "gdp": 0.345,
    "life": 69.4,
    "forest": 90.8,
    "capital": "Нгерулмуд",
@@ -2960,14 +2960,14 @@
    "lng": 134.624
   },
   "pg": {
-   "pop": 8.5234,
+   "pop": 10.7628,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 23.2,
+   "gdp": 32.5,
    "life": 66.3,
    "forest": 75.2,
    "capital": "Порт-Морсби",
@@ -2986,14 +2986,14 @@
    "lng": 147.149
   },
   "ws": {
-   "pop": 0.2,
+   "pop": 0.2193,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 0.797,
+   "gdp": 1.288,
    "life": 71.8,
    "forest": 57.6,
    "capital": "Апиа",
@@ -3012,14 +3012,14 @@
    "lng": -171.833
   },
   "sb": {
-   "pop": 0.6169,
+   "pop": 0.8386,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 1.336,
+   "gdp": 1.75,
    "life": 70.7,
    "forest": 89.8,
    "capital": "Хониара",
@@ -3038,14 +3038,14 @@
    "lng": 159.95
   },
   "to": {
-   "pop": 0.1066,
+   "pop": 0.1037,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 0.441,
+   "gdp": 0.679,
    "life": 73.1,
    "forest": 12.1,
    "capital": "Нукуалофа",
@@ -3058,20 +3058,20 @@
     "ru": "Тонга, официальное название — Королевство Тонга — государство в Полинезии. Граничит на севере с водами Самоа, на востоке — с территориальными водами Ниуэ, на западе — с водами Фиджи. Протяжённость прибрежной полосы — 419 км.",
     "en": "Tonga, officially the Kingdom of Tonga, is an island country in Polynesia, part of Oceania. The country has 171 islands, of which 45 are inhabited."
    },
-   "elo": 520,
+   "elo": 519,
    "eloRank": 239,
    "lat": -21.134,
    "lng": -175.202
   },
   "tv": {
-   "pop": 0.011,
+   "pop": 0.0095,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 0.039,
+   "gdp": 0.057,
    "life": 67.3,
    "forest": 39.6,
    "capital": "Фунафути",
@@ -3090,14 +3090,14 @@
    "lng": 179.117
   },
   "vu": {
-   "pop": 0.2602,
+   "pop": 0.3352,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 0.879,
+   "gdp": 1.354,
    "life": 71.7,
    "forest": 74.6,
    "capital": "Порт-Вила",
@@ -3116,14 +3116,14 @@
    "lng": 168.317
   },
   "ag": {
-   "pop": 0.0888,
+   "pop": 0.0942,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 1.379,
+   "gdp": 2.338,
    "life": 77.8,
    "forest": 17.9,
    "peak": 402,
@@ -3142,14 +3142,14 @@
    "lng": -61.845
   },
   "bs": {
-   "pop": 0.3823,
+   "pop": 0.403,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2024,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 11.1,
+   "gdp": 15.8,
    "life": 74.7,
    "forest": 50.9,
    "capital": "Нассау",
@@ -3168,14 +3168,14 @@
    "lng": -77.339
   },
   "bb": {
-   "pop": 0.2783,
+   "pop": 0.2826,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 5.685,
+   "gdp": 8.017,
    "life": 76.3,
    "forest": 14.6,
    "capital": "Бриджтаун",
@@ -3194,14 +3194,14 @@
    "lng": -59.617
   },
   "bz": {
-   "pop": 0.3489,
+   "pop": 0.4229,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 2.138,
+   "gdp": 3.327,
    "life": 73.7,
    "forest": 58,
    "capital": "Бельмопан",
@@ -3220,14 +3220,14 @@
    "lng": -88.767
   },
   "cr": {
-   "pop": 4.7671,
+   "pop": 5.153,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 52,
+   "gdp": 102.9,
    "life": 81,
    "forest": 59.1,
    "capital": "Сан-Хосе",
@@ -3246,14 +3246,14 @@
    "lng": -84.08
   },
   "dm": {
-   "pop": 0.0704,
+   "pop": 0.0659,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 0.572,
+   "gdp": 0.724,
    "life": 71.3,
    "forest": 76.4,
    "capital": "Розо",
@@ -3272,14 +3272,14 @@
    "lng": -61.383
   },
   "do": {
-   "pop": 10.3155,
+   "pop": 11.5205,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 67,
+   "gdp": 127.4,
    "life": 73.9,
    "forest": 46.7,
    "capital": "Санто-Доминго",
@@ -3298,14 +3298,14 @@
    "lng": -69.936
   },
   "sv": {
-   "pop": 6.163,
+   "pop": 6.3655,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 22.6,
+   "gdp": 36.7,
    "life": 72.3,
    "forest": 33,
    "capital": "Сан-Сальвадор",
@@ -3324,14 +3324,14 @@
    "lng": -89.191
   },
   "gd": {
-   "pop": 0.1141,
+   "pop": 0.1173,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 0.911,
+   "gdp": 1.42,
    "life": 75.4,
    "forest": 51.5,
    "capital": "Сент-Джорджес",
@@ -3350,14 +3350,14 @@
    "lng": -61.753
   },
   "gt": {
-   "pop": 15.6817,
+   "pop": 18.6879,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 57.9,
+   "gdp": 123.3,
    "life": 72.7,
    "forest": 33.1,
    "capital": "Гватемала",
@@ -3376,14 +3376,14 @@
    "lng": -90.513
   },
   "ht": {
-   "pop": 10.3732,
+   "pop": 11.9061,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 15.1,
+   "gdp": 32.1,
    "life": 65.1,
    "forest": 13.5,
    "capital": "Порт-о-Пренс",
@@ -3402,14 +3402,14 @@
    "lng": -72.34
   },
   "hn": {
-   "pop": 9.0631,
+   "pop": 11.0059,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 19.8,
+   "gdp": 39.6,
    "life": 73,
    "forest": 52.8,
    "capital": "Тегусигальпа",
@@ -3428,19 +3428,19 @@
    "lng": -87.205
   },
   "ni": {
-   "pop": 6.0665,
+   "pop": 7.0075,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2023
    },
-   "gdp": 11.9,
+   "gdp": 22.2,
    "life": 75.1,
    "forest": 25.8,
    "capital": "Манагуа",
    "peak": 2107,
-   "peakRu": "",
+   "peakRu": "Cerro Mogotón",
    "peakEn": "Cerro Mogotón",
    "wikiRu": "Никарагуа",
    "wikiEn": "Nicaragua",
@@ -3454,14 +3454,14 @@
    "lng": -86.274
   },
   "pa": {
-   "pop": 3.8921,
+   "pop": 4.5712,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 51.4,
+   "gdp": 90.5,
    "life": 79.8,
    "forest": 62.2,
    "capital": "Панама",
@@ -3480,14 +3480,14 @@
    "lng": -79.535
   },
   "kn": {
-   "pop": 0.0471,
+   "pop": 0.0469,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 0.952,
+   "gdp": 1.184,
    "life": 72.3,
    "forest": 42.1,
    "capital": "Бастер",
@@ -3506,14 +3506,14 @@
    "lng": -62.734
   },
   "lc": {
-   "pop": 0.1741,
+   "pop": 0.1801,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 1.749,
+   "gdp": 2.656,
    "life": 72.8,
    "forest": 53.8,
    "capital": "Кастри",
@@ -3532,14 +3532,14 @@
    "lng": -60.989
   },
   "vc": {
-   "pop": 0.1075,
+   "pop": 0.0999,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 0.771,
+   "gdp": 1.255,
    "life": 71.4,
    "forest": 73.4,
    "capital": "Кингстаун",
@@ -3552,20 +3552,20 @@
     "ru": "Сент-Винсент и Гренадины — независимое государство в Карибском море, входит в Содружество наций.",
     "en": "Saint Vincent and the Grenadines, sometimes known simply as Saint Vincent, is an archipelagic country in the eastern Caribbean."
    },
-   "elo": 1197,
+   "elo": 1196,
    "eloRank": 158,
    "lat": 13.155,
    "lng": -61.227
   },
   "tt": {
-   "pop": 1.3453,
+   "pop": 1.3678,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 29.5,
+   "gdp": 25.9,
    "life": 73.6,
    "forest": 44.2,
    "capital": "Порт-оф-Спейн",
@@ -3584,14 +3584,14 @@
    "lng": -61.517
   },
   "bo": {
-   "pop": 10.8489,
+   "pop": 12.5818,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 33,
+   "gdp": 64.8,
    "life": 68.7,
    "forest": 50.2,
    "capital": "Сукре",
@@ -3610,14 +3610,14 @@
    "lng": -65.26
   },
   "ec": {
-   "pop": 16.0351,
+   "pop": 18.2899,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 102.7,
+   "gdp": 130.3,
    "life": 77.6,
    "forest": 49.7,
    "capital": "Кито",
@@ -3636,14 +3636,14 @@
    "lng": -78.512
   },
   "gy": {
-   "pop": 0.7542,
+   "pop": 0.836,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 4.128,
+   "gdp": 27.1,
    "life": 70.3,
    "forest": 87.1,
    "capital": "Джорджтаун",
@@ -3662,14 +3662,14 @@
    "lng": -58.151
   },
   "py": {
-   "pop": 6.0698,
+   "pop": 7.0131,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 40.4,
+   "gdp": 49.3,
    "life": 74,
    "forest": 36.5,
    "capital": "Асунсьон",
@@ -3688,14 +3688,14 @@
    "lng": -57.634
   },
   "pe": {
-   "pop": 30.1158,
+   "pop": 34.5767,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 200.8,
+   "gdp": 334.9,
    "life": 77.9,
    "forest": 52.7,
    "capital": "Лима",
@@ -3714,14 +3714,14 @@
    "lng": -77.037
   },
   "sr": {
-   "pop": 0.5754,
+   "pop": 0.6399,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 5.241,
+   "gdp": 4.524,
    "life": 73.8,
    "forest": 91.5,
    "capital": "Парамарибо",
@@ -3740,14 +3740,14 @@
    "lng": -55.167
   },
   "uy": {
-   "pop": 3.3563,
+   "pop": 3.3847,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 61.5,
+   "gdp": 85.3,
    "life": 78.3,
    "forest": 11.5,
    "capital": "Монтевидео",
@@ -3766,14 +3766,14 @@
    "lng": -56.191
   },
   "ve": {
-   "pop": 30.2541,
+   "pop": 28.5169,
    "year": {
-    "pop": 2014,
-    "gdp": 2014,
+    "pop": 2025,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 214.8,
+   "gdp": 99.7,
    "life": 72.7,
    "forest": 53.4,
    "capital": "Каракас",
