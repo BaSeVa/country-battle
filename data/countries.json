@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "sources": {
   "restcountries": {
    "ok": false,
@@ -82,8 +82,8 @@
     "ru": "Соединённые Штаты Америки — государство в Северной Америке площадью — 9 831 513 км².",
     "en": "The United States of America, also known as the United States or America, is a country primarily located in North America. It is a federal republic consisting of 50 states and a federal capital district, Washington, D.C."
    },
-   "elo": 1810,
-   "eloRank": 24,
+   "elo": 1816,
+   "eloRank": 23,
    "lat": 38.895,
    "lng": -77.037
   },
@@ -108,7 +108,7 @@
     "ru": "Китай, официальное название — Китайская Народная Республика, сокращённо — КНР — государство в Восточной Азии. Поэтическое название — Поднебесная.",
     "en": "China, officially the People's Republic of China, is a country in East Asia. It is divided into 33 province-level divisions, including two special administrative regions."
    },
-   "elo": 1355,
+   "elo": 1354,
    "eloRank": 114,
    "lat": 39.904,
    "lng": 116.408
@@ -288,7 +288,7 @@
    "wikiEn": "United_Kingdom",
    "wiki": {
     "ru": "Великобритания, или Соединённое Королевство, полная официальная форма — Соединённое Королевство Великобритании и Северной Ирландии — островное государство у северо-западного побережья континентальной Европы, состоящее из Англии, Шотландии, Уэльса и Северной Ирландии.",
-    "en": "The United Kingdom of Great Britain and Northern Ireland, commonly known as the United Kingdom or Britain, is a country in Northwestern Europe, off the coast of the continental mainland."
+    "en": "The United Kingdom of Great Britain and Northern Ireland, commonly known as the United Kingdom or Britain, is an island country in Northwestern Europe, off the coast of the continental mainland."
    },
    "elo": 2182,
    "eloRank": 2,
@@ -360,15 +360,15 @@
    "forest": 34.2,
    "capital": "Мехико",
    "peak": 5636,
-   "peakRu": "Пик Орисаба",
-   "peakEn": "Citlaltepetl",
+   "peakRu": "Орисаба",
+   "peakEn": "Pico de Orizaba",
    "wikiRu": "Мексика",
    "wikiEn": "Mexico",
    "wiki": {
     "ru": "Мексика, официально — Мексиканские Соединённые Штаты — государство в Северной Америке, на севере граничащее с Соединёнными Штатами Америки, на юго-востоке — с Белизом и Гватемалой.",
     "en": "Mexico, officially the United Mexican States, is a country in North America."
    },
-   "elo": 1841,
+   "elo": 1842,
    "eloRank": 21,
    "lat": 19.354,
    "lng": -99.136
@@ -577,7 +577,7 @@
     "en": "Nigeria, officially the Federal Republic of Nigeria, is a country in West Africa between the Sahel to the north and the Gulf of Guinea in the Atlantic Ocean to the south. It covers an area of 923,769 square kilometres."
    },
    "elo": 1699,
-   "eloRank": 42,
+   "eloRank": 43,
    "lat": 9.056,
    "lng": 7.491
   },
@@ -732,7 +732,7 @@
     "ru": "Норвегия, официальное название — Королевство Норвегия — государство в Северной Европе, располагающееся в западной части Скандинавского полуострова и на огромном количестве прилегающих мелких островов, а также на архипелаге Шпицберген, островах Ян-Майен и Медвежьем в Сев",
     "en": "Norway, officially the Kingdom of Norway, is a Nordic country comprising the western and northernmost parts of the Scandinavian Peninsula in Northern Europe, the remote Arctic island Jan Mayen and the archipelago of Svalbard."
    },
-   "elo": 1935,
+   "elo": 1934,
    "eloRank": 12,
    "lat": 59.913,
    "lng": 10.739
@@ -914,7 +914,7 @@
     "ru": "Южно-Африканская Республика — государство на юге Африки. На севере граничит с Намибией, Ботсваной и Зимбабве, на северо-востоке — с Мозамбиком и Эсватини. Внутри территории ЮАР находится государство-анклав Лесото.",
     "en": "South Africa, officially the Republic of South Africa, is the southernmost country in Africa."
    },
-   "elo": 1592,
+   "elo": 1593,
    "eloRank": 64,
    "lat": -33.925,
    "lng": 18.424
@@ -966,8 +966,8 @@
     "ru": "Ямайка — островное государство в составе Британского содружества в Вест-Индии. Расположена в Карибском море, к югу от Кубы, к западу от Гаити.",
     "en": "Jamaica is an island country in the Caribbean, covering 10,991 square kilometres. It is the third-largest island in the Greater Antilles and the Caribbean, after Cuba and Hispaniola."
    },
-   "elo": 1570,
-   "eloRank": 68,
+   "elo": 1565,
+   "eloRank": 70,
    "lat": 17.971,
    "lng": -76.793
   },
@@ -1096,8 +1096,8 @@
     "ru": "Албания, полная официальная форма — Республика Албания, — государство в западной части Балканского полуострова.",
     "en": "Albania, officially the Republic of Albania, is a country in Southeastern Europe."
    },
-   "elo": 1650,
-   "eloRank": 55,
+   "elo": 1651,
+   "eloRank": 54,
    "lat": 41.328,
    "lng": 19.818
   },
@@ -1486,8 +1486,8 @@
     "ru": "Литва, официально Литовская Республика, — государство в Северной Европе. Площадь — 65 302 км². Протяжённость с севера на юг — 280 км, а с запада на восток — 370 км. Население составляет 2 895 058 человек.",
     "en": "Lithuania, officially the Republic of Lithuania, is a country in the Baltic region of Europe."
    },
-   "elo": 1282,
-   "eloRank": 144,
+   "elo": 1281,
+   "eloRank": 145,
    "lat": 54.687,
    "lng": 25.28
   },
@@ -1616,7 +1616,7 @@
     "ru": "Черногория — государство в Юго-Восточной Европе, на Балканском полуострове. На юго-западе омывается Адриатическим морем.",
     "en": "Montenegro is a country in Southeastern Europe, on the Balkan Peninsula. Its 25 municipalities have a total population of 633,158 people in an area of 13,883 km2."
    },
-   "elo": 1526,
+   "elo": 1525,
    "eloRank": 76,
    "lat": 42.441,
    "lng": 19.263
@@ -1669,7 +1669,7 @@
     "en": "Romania is a country in Central and Southeastern Europe. It lies on the lower course of the Danube, north of the Balkan Peninsula, and on the northwestern shore of the Black Sea."
    },
    "elo": 1566,
-   "eloRank": 70,
+   "eloRank": 69,
    "lat": 44.413,
    "lng": 26.098
   },
@@ -1721,7 +1721,7 @@
     "en": "Serbia, officially the Republic of Serbia, is a landlocked country in Southeastern and Central Europe."
    },
    "elo": 1653,
-   "eloRank": 52,
+   "eloRank": 51,
    "lat": 44.818,
    "lng": 20.457
   },
@@ -1747,7 +1747,7 @@
     "en": "Slovakia, officially the Slovak Republic, is a landlocked country in Central Europe. It is bordered by Poland to the north, Ukraine to the east, Hungary to the south, Austria to the west, and the Czech Republic to the northwest."
    },
    "elo": 1652,
-   "eloRank": 53,
+   "eloRank": 52,
    "lat": 48.152,
    "lng": 17.109
   },
@@ -1915,7 +1915,7 @@
    "wikiRu": "Бахрейн",
    "wikiEn": "Bahrain",
    "wiki": {
-    "ru": "Бахрейн, официальное название — Королевство Бахрейн — суверенное островное государство в Персидском заливе, расположенное на небольшом архипелаге, который состоит из 51 естественного и 33 искусственных островов, сосредоточенных вокруг острова Бахрейн, который составляет",
+    "ru": "Бахрейн, официальное название — Королевство Бахрейн, ранее известное как Дильмун — суверенное островное государство в Персидском заливе, расположенное на небольшом архипелаге, который состоит из 51 естественного и 33 искусственных островов, сосредоточенных вокруг остров",
     "en": "Bahrain, officially the Kingdom of Bahrain, is an island country east of the Arabian Peninsula in West Asia."
    },
    "elo": 1337,
@@ -1970,7 +1970,7 @@
     "ru": "Бутан, официальное название — Королевство Бутан — государство в Южной Азии в Гималаях, расположенное между Индией и КНР.",
     "en": "Bhutan, officially the Kingdom of Bhutan, is a landlocked country in South Asia, located in the Eastern Himalayas, bordering China's Tibet Autonomous Region to the north and northwest and India to the south and southeast."
    },
-   "elo": 629,
+   "elo": 630,
    "eloRank": 229,
    "lat": 27.471,
    "lng": 89.634
@@ -2067,7 +2067,7 @@
    "capital": "Тегеран",
    "peak": 5628,
    "peakRu": "Демавенд",
-   "peakEn": "Damavand",
+   "peakEn": "Mount Damavand",
    "wikiRu": "Иран",
    "wikiEn": "Iran",
    "wiki": {
@@ -2231,7 +2231,7 @@
     "en": "Laos, officially the Lao People's Democratic Republic, is a country in Mainland Southeast Asia; it is the only landlocked country in Southeast Asia."
    },
    "elo": 725,
-   "eloRank": 216,
+   "eloRank": 215,
    "lat": 17.98,
    "lng": 102.63
   },
@@ -2334,7 +2334,7 @@
     "ru": "Монголия — государство в Северо-Восточной Азии, граничащее с Россией на севере и с Китаем на юге. Монголия относится к числу государств, не имеющих выхода к морю. По площади занимает 18-е место в мире.",
     "en": "Mongolia is a landlocked country in East Asia."
    },
-   "elo": 726,
+   "elo": 725,
    "eloRank": 215,
    "lat": 47.921,
    "lng": 106.906
@@ -2403,7 +2403,7 @@
    "capital": "Пхеньян",
    "peak": 2744,
    "peakRu": "Пэктусан",
-   "peakEn": "Baekdu Mountain",
+   "peakEn": "Mount Paektu",
    "wikiRu": "Корейская_Народно-Демократическая_Республика",
    "wikiEn": "North_Korea",
    "wiki": {
@@ -2436,7 +2436,7 @@
     "ru": "Оман, официальное название — Султанат Оман — государство в Передней Азии со столицей в Маскате, на юго-востоке Аравийского полуострова. Граничит с Саудовской Аравией, Объединёнными Арабскими Эмиратами и Йеменом.",
     "en": "Oman, officially the Sultanate of Oman, is a country in the southeastern Arabian Peninsula in West Asia. It shares land borders with Saudi Arabia, the United Arab Emirates, and Yemen, and maritime borders with Iran and Pakistan."
    },
-   "elo": 1447,
+   "elo": 1448,
    "eloRank": 92,
    "lat": 23.614,
    "lng": 58.592
@@ -2748,7 +2748,7 @@
     "ru": "Узбекистан, официальное название — Республика Узбекистан — государство, расположенное в центральной части Средней Азии. Является нейтральным государством. Площадь — 448 924 км².",
     "en": "Uzbekistan, officially the Republic of Uzbekistan, is a country located in Central Asia. It is one of two doubly landlocked countries in the world, the other being Liechtenstein."
    },
-   "elo": 1646,
+   "elo": 1645,
    "eloRank": 57,
    "lat": 41.311,
    "lng": 69.28
@@ -2850,7 +2850,7 @@
    "wikiEn": "Kiribati",
    "wiki": {
     "ru": "Кирибати, официальное название — Республика Кирибати — тихоокеанское государство, расположенное в Микронезии и Полинезии.",
-    "en": "Kiribati, officially the Republic of Kiribati, is an archipelagic country spanning the Micronesia and Polynesia sub-regions of Oceania in the central Pacific Ocean."
+    "en": "Kiribati, officially the Republic of Kiribati, is an island country in Oceania. It consists of 33 atolls and coral islands with a total area of 811 km2, dispersed over 3."
    },
    "elo": 544,
    "eloRank": 238,
@@ -2904,7 +2904,7 @@
     "ru": "Федеративные Штаты Микронезии, иногда просто Микронезия — государство в Океании, расположенное на Каролинских островах, к северу от берегов Новой Гвинеи, в Микронезии.",
     "en": "The Federated States of Micronesia, or simply Micronesia, is an island country in Micronesia, a region of Oceania."
    },
-   "elo": 563,
+   "elo": 564,
    "eloRank": 235,
    "lat": 6.918,
    "lng": 158.185
@@ -3370,8 +3370,8 @@
     "ru": "Гватемала, официальное название — Республика Гватемала — государство в Центральной Америке. Граничит с Сальвадором на юго-западе, Гондурасом на юге, Белизом на северо-востоке и Мексикой на севере.",
     "en": "Guatemala, officially the Republic of Guatemala, is a country in northern Central America. It is bordered to the north and west by Mexico, to the northeast by Belize, to the east by Honduras, and to the southeast by El Salvador."
    },
-   "elo": 1501,
-   "eloRank": 82,
+   "elo": 1502,
+   "eloRank": 81,
    "lat": 14.642,
    "lng": -90.513
   },
@@ -3474,8 +3474,8 @@
     "ru": "Панама, официальное название — Республика Панама — государство в Центральной Америке на Панамском перешейке между Карибским морем и Тихим океаном с президентской формой правления, унитарным государственным устройством и демократическим политическим режимом.",
     "en": "Panama, officially the Republic of Panama, is a country located at the southern end of Central America in North America, bordering South America."
    },
-   "elo": 1661,
-   "eloRank": 51,
+   "elo": 1649,
+   "eloRank": 55,
    "lat": 8.971,
    "lng": -79.535
   },
@@ -3526,7 +3526,7 @@
     "ru": "Сент-Люсия — островное государство, расположенное на одноимённом острове в Наветренных островах Вест-Индии между островами Сент-Винсент и Мартиника.",
     "en": "Saint Lucia is an island country in the eastern and southern Caribbean."
    },
-   "elo": 1127,
+   "elo": 1126,
    "eloRank": 170,
    "lat": 14.011,
    "lng": -60.989
@@ -3543,7 +3543,7 @@
    "life": 71.4,
    "forest": 73.4,
    "capital": "Кингстаун",
-   "peak": 1220,
+   "peak": 1235,
    "peakRu": "Суфриер",
    "peakEn": "La Soufrière",
    "wikiRu": "Сент-Винсент_и_Гренадины",
@@ -3708,8 +3708,8 @@
     "ru": "Перу, устаревшее Перу, официальное название — Республика Перу, — государство в Южной Америке. Граничит на северо-западе с Эквадором, на севере — с Колумбией, на востоке — с Бразилией, на юго-востоке — с Боливией и Чили.",
     "en": "Peru, officially the Republic of Peru, is a country in western South America."
    },
-   "elo": 1689,
-   "eloRank": 44,
+   "elo": 1701,
+   "eloRank": 42,
    "lat": -12.06,
    "lng": -77.037
   },
