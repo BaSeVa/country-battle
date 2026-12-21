@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "sources": {
   "restcountries": {
    "ok": false,
@@ -173,7 +173,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 3956.1,
+   "gdp": 3909,
    "life": 72.2,
    "forest": 24.4,
    "capital": "Нью-Дели",
@@ -192,14 +192,14 @@
    "lng": 77.209
   },
   "de": {
-   "pop": 83.4912,
+   "pop": 83.5221,
    "year": {
     "pop": 2025,
     "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 5050.9,
+   "gdp": 5118.5,
    "life": 80.8,
    "forest": 32.8,
    "capital": "Берлин",
@@ -218,14 +218,14 @@
    "lng": 13.383
   },
   "fr": {
-   "pop": 68.7203,
+   "pop": 68.9975,
    "year": {
     "pop": 2025,
     "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 3366.3,
+   "gdp": 3379.8,
    "life": 83,
    "forest": 32.9,
    "capital": "Париж",
@@ -244,14 +244,14 @@
    "lng": 2.352
   },
   "it": {
-   "pop": 58.9157,
+   "pop": 58.9431,
    "year": {
     "pop": 2025,
     "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 2551.6,
+   "gdp": 2559.4,
    "life": 84,
    "forest": 31.8,
    "capital": "Рим",
@@ -270,14 +270,14 @@
    "lng": 12.483
   },
   "gb": {
-   "pop": 69.487,
+   "pop": 69.502,
    "year": {
     "pop": 2025,
     "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 4002.6,
+   "gdp": 4008.8,
    "life": 81.4,
    "forest": 13.5,
    "capital": "Лондон",
@@ -296,14 +296,14 @@
    "lng": -0.127
   },
   "es": {
-   "pop": 49.3551,
+   "pop": 49.3592,
    "year": {
     "pop": 2025,
     "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 1906.5,
+   "gdp": 1909.7,
    "life": 83.9,
    "forest": 38.2,
    "capital": "Мадрид",
@@ -329,7 +329,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 2319.9,
+   "gdp": 2321.2,
    "life": 82.1,
    "forest": 42,
    "capital": "Оттава",
@@ -339,7 +339,7 @@
    "wikiRu": "Канада",
    "wikiEn": "Canada",
    "wiki": {
-    "ru": "Канада — государство в Северной Америке, крупнейшее по площади на этом континенте и второе по площади в мире. По численности населения 36-е государство в мире. Плотность населения является одной из самых низких в мире.",
+    "ru": "Канада — государство в Северной Америке, крупнейшее по площади на этом континенте и второе по площади в мире после России. По численности населения занимает 36-е место в мире.",
     "en": "Canada is a country in North America."
    },
    "elo": 1762,
@@ -355,7 +355,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 1832.6,
+   "gdp": 1835,
    "life": 75.3,
    "forest": 34.2,
    "capital": "Мехико",
@@ -400,14 +400,14 @@
    "lng": 31.236
   },
   "au": {
-   "pop": 27.6144,
+   "pop": 27.611,
    "year": {
     "pop": 2025,
     "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 1798.5,
+   "gdp": 1804.9,
    "life": 83.1,
    "forest": 17.4,
    "capital": "Канберра",
@@ -433,7 +433,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 1872.4,
+   "gdp": 1881.7,
    "life": 83.6,
    "forest": 64.4,
    "capital": "Сеул",
@@ -452,7 +452,7 @@
    "lng": 126.99
   },
   "ch": {
-   "pop": 9.0924,
+   "pop": 9.0877,
    "year": {
     "pop": 2025,
     "gdp": 2025,
@@ -485,7 +485,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 1597.3,
+   "gdp": 1602.9,
    "life": 77.4,
    "forest": 29.5,
    "capital": "Анкара",
@@ -511,7 +511,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 306.2,
+   "gdp": 306.3,
    "life": 74.5,
    "forest": 1.3,
    "capital": "Астана",
@@ -537,7 +537,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 683.1,
+   "gdp": 685.2,
    "life": 77.5,
    "forest": 17.1,
    "capital": "Буэнос-Айрес",
@@ -582,7 +582,7 @@
    "lng": 7.491
   },
   "gr": {
-   "pop": 10.414,
+   "pop": 10.3695,
    "year": {
     "pop": 2025,
     "gdp": 2025,
@@ -608,14 +608,14 @@
    "lng": 23.728
   },
   "nl": {
-   "pop": 18.0876,
+   "pop": 18.0871,
    "year": {
     "pop": 2025,
     "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 1332.8,
+   "gdp": 1322.7,
    "life": 82,
    "forest": 11,
    "capital": "Амстердам",
@@ -634,14 +634,14 @@
    "lng": 4.883
   },
   "pt": {
-   "pop": 10.8049,
+   "pop": 11.4056,
    "year": {
     "pop": 2025,
     "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 346.6,
+   "gdp": 348.6,
    "life": 82.4,
    "forest": 36.6,
    "capital": "Лиссабон",
@@ -660,14 +660,14 @@
    "lng": -9.139
   },
   "pl": {
-   "pop": 36.4359,
+   "pop": 36.4151,
    "year": {
     "pop": 2025,
     "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 1035.5,
+   "gdp": 1041.2,
    "life": 78.4,
    "forest": 31,
    "capital": "Варшава",
@@ -686,14 +686,14 @@
    "lng": 21.011
   },
   "fi": {
-   "pop": 5.6464,
+   "pop": 5.6444,
    "year": {
     "pop": 2025,
     "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 317,
+   "gdp": 318.4,
    "life": 82.3,
    "forest": 74.2,
    "capital": "Хельсинки",
@@ -738,14 +738,14 @@
    "lng": 10.739
   },
   "is": {
-   "pop": 0.3924,
+   "pop": 0.3919,
    "year": {
     "pop": 2025,
     "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 38.6,
+   "gdp": 38.5,
    "life": 82.8,
    "forest": 0.6,
    "capital": "Рейкьявик",
@@ -764,14 +764,14 @@
    "lng": -21.935
   },
   "ie": {
-   "pop": 5.4844,
+   "pop": 5.4754,
    "year": {
     "pop": 2025,
     "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 721.7,
+   "gdp": 680.7,
    "life": 83,
    "forest": 12,
    "capital": "Дублин",
@@ -797,7 +797,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 669,
+   "gdp": 676.5,
    "life": 84.1,
    "forest": 68.6,
    "capital": "Стокгольм",
@@ -849,7 +849,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 577,
+   "gdp": 576.9,
    "life": 76.6,
    "forest": 38.7,
    "capital": "Бангкок",
@@ -901,7 +901,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 427.2,
+   "gdp": 449.7,
    "life": 66.3,
    "forest": 18.8,
    "capital": "Кейптаун",
@@ -1005,7 +1005,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 457.4,
+   "gdp": 457.1,
    "life": 77.9,
    "forest": 53.7,
    "capital": "Богота",
@@ -1109,7 +1109,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 4.501,
+   "gdp": 4.572,
    "life": 84.2,
    "forest": 38.9,
    "capital": "Андорра-ла-Велья",
@@ -1128,19 +1128,19 @@
    "lng": 1.522
   },
   "at": {
-   "pop": 9.2082,
+   "pop": 9.2066,
    "year": {
     "pop": 2025,
     "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 579.5,
+   "gdp": 585.6,
    "life": 82,
    "forest": 47.3,
    "capital": "Вена",
    "peak": 3798,
-   "peakRu": "Гросглокнер",
+   "peakRu": "Гросглоккнер",
    "peakEn": "Grossglockner",
    "wikiRu": "Австрия",
    "wikiEn": "Austria",
@@ -1154,7 +1154,7 @@
    "lng": 16.372
   },
   "by": {
-   "pop": 9.086,
+   "pop": 9.0827,
    "year": {
     "pop": 2025,
     "gdp": 2025,
@@ -1180,7 +1180,7 @@
    "lng": 27.562
   },
   "be": {
-   "pop": 11.9418,
+   "pop": 11.9194,
    "year": {
     "pop": 2025,
     "gdp": 2025,
@@ -1213,7 +1213,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 32.6,
+   "gdp": 33.5,
    "life": 78,
    "forest": 42.2,
    "capital": "Сараево",
@@ -1232,14 +1232,14 @@
    "lng": 18.413
   },
   "bg": {
-   "pop": 6.4333,
+   "pop": 6.4303,
    "year": {
     "pop": 2025,
     "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 130.8,
+   "gdp": 131.4,
    "life": 75.8,
    "forest": 36.4,
    "capital": "София",
@@ -1258,14 +1258,14 @@
    "lng": 23.322
   },
   "hr": {
-   "pop": 3.8762,
+   "pop": 3.875,
    "year": {
     "pop": 2025,
     "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 105.1,
+   "gdp": 106.2,
    "life": 78.9,
    "forest": 34.8,
    "capital": "Загреб",
@@ -1291,7 +1291,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 41.2,
+   "gdp": 43.3,
    "life": 81.8,
    "forest": 18.6,
    "capital": "Никосия",
@@ -1310,7 +1310,7 @@
    "lng": 33.365
   },
   "cz": {
-   "pop": 10.8869,
+   "pop": 10.9127,
    "year": {
     "pop": 2025,
     "gdp": 2025,
@@ -1343,7 +1343,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 462.5,
+   "gdp": 470.9,
    "life": 82.3,
    "forest": 16,
    "capital": "Копенгаген",
@@ -1362,14 +1362,14 @@
    "lng": 12.569
   },
   "ee": {
-   "pop": 1.3665,
+   "pop": 1.3654,
    "year": {
     "pop": 2025,
     "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 47,
+   "gdp": 47.3,
    "life": 79.3,
    "forest": 57.2,
    "capital": "Таллин",
@@ -1388,7 +1388,7 @@
    "lng": 24.745
   },
   "hu": {
-   "pop": 9.5143,
+   "pop": 9.514,
    "year": {
     "pop": 2025,
     "gdp": 2025,
@@ -1414,14 +1414,14 @@
    "lng": 19.041
   },
   "lv": {
-   "pop": 1.8478,
+   "pop": 1.8528,
    "year": {
     "pop": 2025,
     "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 48.6,
+   "gdp": 49.3,
    "life": 76.4,
    "forest": 55.6,
    "capital": "Рига",
@@ -1440,7 +1440,7 @@
    "lng": 24.107
   },
   "li": {
-   "pop": 0.041,
+   "pop": 0.0411,
    "year": {
     "pop": 2025,
     "gdp": 2024,
@@ -1466,14 +1466,14 @@
    "lng": 9.522
   },
   "lt": {
-   "pop": 2.8888,
+   "pop": 2.8891,
    "year": {
     "pop": 2025,
     "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 95.2,
+   "gdp": 96.2,
    "life": 77.2,
    "forest": 35.4,
    "capital": "Вильнюс",
@@ -1492,7 +1492,7 @@
    "lng": 25.28
   },
   "lu": {
-   "pop": 0.687,
+   "pop": 0.6865,
    "year": {
     "pop": 2025,
     "gdp": 2025,
@@ -1518,14 +1518,14 @@
    "lng": 6.13
   },
   "mt": {
-   "pop": 0.5797,
+   "pop": 0.5813,
    "year": {
     "pop": 2025,
     "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 27.8,
+   "gdp": 27.9,
    "life": 83,
    "forest": 1.5,
    "capital": "Валлетта",
@@ -1544,7 +1544,7 @@
    "lng": 14.513
   },
   "md": {
-   "pop": 2.3605,
+   "pop": 2.3771,
    "year": {
     "pop": 2025,
     "gdp": 2025,
@@ -1573,11 +1573,11 @@
    "pop": 0.0383,
    "year": {
     "pop": 2025,
-    "gdp": 2024,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2023
    },
-   "gdp": 11.1,
+   "gdp": 12,
    "life": 86.5,
    "forest": 0,
    "capital": "Монако",
@@ -1603,7 +1603,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 9.233,
+   "gdp": 9.344,
    "life": 77.9,
    "forest": 61.5,
    "capital": "Подгорица",
@@ -1622,14 +1622,14 @@
    "lng": 19.263
   },
   "mk": {
-   "pop": 1.8209,
+   "pop": 1.8205,
    "year": {
     "pop": 2025,
     "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 19.1,
+   "gdp": 20.2,
    "life": 76.6,
    "forest": 40.8,
    "capital": "Скопье",
@@ -1648,14 +1648,14 @@
    "eloRank": 81
   },
   "ro": {
-   "pop": 19.0203,
+   "pop": 19.0422,
    "year": {
     "pop": 2025,
     "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 428.7,
+   "gdp": 431.7,
    "life": 76.5,
    "forest": 30.2,
    "capital": "Бухарест",
@@ -1700,14 +1700,14 @@
    "lng": 12.448
   },
   "rs": {
-   "pop": 6.5491,
+   "pop": 6.5499,
    "year": {
     "pop": 2025,
     "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 100,
+   "gdp": 101.5,
    "life": 76,
    "forest": 39.2,
    "capital": "Белград",
@@ -1726,7 +1726,7 @@
    "lng": 20.457
   },
   "sk": {
-   "pop": 5.4138,
+   "pop": 5.4144,
    "year": {
     "pop": 2025,
     "gdp": 2025,
@@ -1752,14 +1752,14 @@
    "lng": 17.109
   },
   "si": {
-   "pop": 2.131,
+   "pop": 2.133,
    "year": {
     "pop": 2025,
     "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 79.6,
+   "gdp": 80.4,
    "life": 82.3,
    "forest": 61.8,
    "capital": "Любляна",
@@ -1846,14 +1846,14 @@
    "lng": 69.166
   },
   "am": {
-   "pop": 3.0867,
+   "pop": 3.0866,
    "year": {
     "pop": 2025,
     "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 29.2,
+   "gdp": 29.3,
    "life": 78.3,
    "forest": 11.8,
    "capital": "Ереван",
@@ -1872,7 +1872,7 @@
    "lng": 44.514
   },
   "az": {
-   "pop": 10.247,
+   "pop": 10.2436,
    "year": {
     "pop": 2025,
     "gdp": 2025,
@@ -1898,7 +1898,7 @@
    "lng": 49.835
   },
   "bh": {
-   "pop": 1.6004,
+   "pop": 1.6033,
    "year": {
     "pop": 2025,
     "gdp": 2025,
@@ -1957,7 +1957,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 3.579,
+   "gdp": 3.654,
    "life": 73.3,
    "forest": 70.4,
    "capital": "Тхимпху",
@@ -2035,7 +2035,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 38.1,
+   "gdp": 39.5,
    "life": 74.7,
    "forest": 44.6,
    "capital": "Тбилиси",
@@ -2061,7 +2061,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 362.7,
+   "gdp": 443.2,
    "life": 77.9,
    "forest": 6.6,
    "capital": "Тегеран",
@@ -2087,7 +2087,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 254.4,
+   "gdp": 229.2,
    "life": 72.4,
    "forest": 1.6,
    "capital": "Багдад",
@@ -2113,7 +2113,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 610.8,
+   "gdp": 616.6,
    "life": 83.2,
    "forest": 6.8,
    "capital": "Иерусалим",
@@ -2239,11 +2239,11 @@
    "pop": 5.8494,
    "year": {
     "pop": 2025,
-    "gdp": 2024,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 26,
+   "gdp": 36.9,
    "life": 77.9,
    "forest": 13.8,
    "capital": "Бейрут",
@@ -2269,7 +2269,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 472.2,
+   "gdp": 472.7,
    "life": 76.8,
    "forest": 57.7,
    "capital": "Куала-Лумпур",
@@ -2295,7 +2295,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 7.741,
+   "gdp": 7.742,
    "life": 81.3,
    "forest": 12.5,
    "capital": "Мале",
@@ -2314,7 +2314,7 @@
    "lng": 73.508
   },
   "mn": {
-   "pop": 3.569,
+   "pop": 3.5728,
    "year": {
     "pop": 2025,
     "gdp": 2025,
@@ -2347,7 +2347,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 81.7,
+   "gdp": 84.5,
    "life": 67.1,
    "forest": 42,
    "capital": "Нейпьидо",
@@ -2423,7 +2423,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 109.6,
+   "gdp": 109.7,
    "life": 80.2,
    "forest": 0,
    "capital": "Маскат",
@@ -2449,7 +2449,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 407.3,
+   "gdp": 408.6,
    "life": 67.8,
    "forest": 4.1,
    "capital": "Исламабад",
@@ -2494,7 +2494,7 @@
    "lng": 120.977
   },
   "qa": {
-   "pop": 2.9722,
+   "pop": 2.8734,
    "year": {
     "pop": 2025,
     "gdp": 2025,
@@ -2527,7 +2527,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 1276.9,
+   "gdp": 1273.6,
    "life": 79,
    "forest": 1.3,
    "capital": "Эр-Рияд",
@@ -2598,7 +2598,7 @@
    "lng": 79.916
   },
   "sy": {
-   "pop": 25.6204,
+   "pop": 25.7318,
    "year": {
     "pop": 2025,
     "gdp": 2022,
@@ -2657,7 +2657,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 1.902,
+   "gdp": 2.001,
    "life": 67.9,
    "forest": 71,
    "capital": "Дили",
@@ -2705,11 +2705,11 @@
    "pop": 11.5131,
    "year": {
     "pop": 2025,
-    "gdp": 2024,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 552.3,
+   "gdp": 614.4,
    "life": 83.1,
    "forest": 4.6,
    "capital": "Абу-Даби",
@@ -2735,7 +2735,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 147,
+   "gdp": 169.1,
    "life": 72.5,
    "forest": 8.8,
    "capital": "Ташкент",
@@ -2813,7 +2813,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 6.198,
+   "gdp": 6.175,
    "life": 67.5,
    "forest": 61.7,
    "capital": "Сува",
@@ -2839,7 +2839,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 0.349,
+   "gdp": 0.383,
    "life": 66.6,
    "forest": 1.3,
    "capital": "Южная Тарава",
@@ -2865,7 +2865,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 0.308,
+   "gdp": 0.303,
    "life": 67.1,
    "forest": 53.6,
    "capital": "Маджуро",
@@ -2891,7 +2891,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 0.502,
+   "gdp": 0.515,
    "life": 67.4,
    "forest": 92.1,
    "capital": "Паликир",
@@ -2941,7 +2941,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 0.345,
+   "gdp": 0.352,
    "life": 69.4,
    "forest": 90.8,
    "capital": "Нгерулмуд",
@@ -2967,7 +2967,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 32.5,
+   "gdp": 33.1,
    "life": 66.3,
    "forest": 75.2,
    "capital": "Порт-Морсби",
@@ -3045,7 +3045,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 0.679,
+   "gdp": 0.684,
    "life": 73.1,
    "forest": 12.1,
    "capital": "Нукуалофа",
@@ -3071,7 +3071,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 0.057,
+   "gdp": 0.07,
    "life": 67.3,
    "forest": 39.6,
    "capital": "Фунафути",
@@ -3097,7 +3097,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 1.354,
+   "gdp": 1.344,
    "life": 71.7,
    "forest": 74.6,
    "capital": "Порт-Вила",
@@ -3123,7 +3123,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 2.338,
+   "gdp": 2.249,
    "life": 77.8,
    "forest": 17.9,
    "peak": 402,
@@ -3133,7 +3133,7 @@
    "wikiEn": "Antigua_and_Barbuda",
    "wiki": {
     "ru": "Антигуа и Барбуда — государство на одноимённых островах и острове Редонда в группе Малых Антильских островов.",
-    "en": "Antigua and Barbuda is an archipelagic country in the Caribbean composed of Antigua, Barbuda, and dozens of other small islands."
+    "en": "Antigua and Barbuda is an archipelagic country in the Caribbean composed of Antigua, Barbuda, and dozens of other small islands. Antigua and Barbuda has a total area of 440 km2."
    },
    "elo": 926,
    "eloRank": 197,
@@ -3145,11 +3145,11 @@
    "pop": 0.403,
    "year": {
     "pop": 2025,
-    "gdp": 2024,
+    "gdp": 2025,
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 15.8,
+   "gdp": 17.2,
    "life": 74.7,
    "forest": 50.9,
    "capital": "Нассау",
@@ -3201,7 +3201,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 3.327,
+   "gdp": 3.334,
    "life": 73.7,
    "forest": 58,
    "capital": "Бельмопан",
@@ -3253,7 +3253,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 0.724,
+   "gdp": 0.738,
    "life": 71.3,
    "forest": 76.4,
    "capital": "Розо",
@@ -3331,7 +3331,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 1.42,
+   "gdp": 1.46,
    "life": 75.4,
    "forest": 51.5,
    "capital": "Сент-Джорджес",
@@ -3461,13 +3461,13 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 90.5,
+   "gdp": 90.7,
    "life": 79.8,
    "forest": 62.2,
    "capital": "Панама",
    "peak": 3475,
    "peakRu": "Бару",
-   "peakEn": "Volcan Baru",
+   "peakEn": "Volcán Barú",
    "wikiRu": "Панама",
    "wikiEn": "Panama",
    "wiki": {
@@ -3487,7 +3487,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 1.184,
+   "gdp": 1.174,
    "life": 72.3,
    "forest": 42.1,
    "capital": "Бастер",
@@ -3539,7 +3539,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 1.255,
+   "gdp": 1.196,
    "life": 71.4,
    "forest": 73.4,
    "capital": "Кингстаун",
@@ -3643,7 +3643,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 27.1,
+   "gdp": 26.8,
    "life": 70.3,
    "forest": 87.1,
    "capital": "Джорджтаун",
@@ -3654,7 +3654,7 @@
    "wikiEn": "Guyana",
    "wiki": {
     "ru": "Гайана, полное официальное название — Кооперативная Республика Гайана — государство на северо-востоке Южной Америки.",
-    "en": "Guyana, officially the Co-operative Republic of Guyana, is a country in South America. It is bordered by the Atlantic Ocean to the north, Suriname to the east, Brazil to the south and southwest, and Venezuela to the west."
+    "en": "Guyana, officially the Co-operative Republic of Guyana, is a country in northern South America. It is bordered by the Atlantic Ocean to the north, Suriname to the east, Brazil to the south and southwest, and Venezuela to the west."
    },
    "elo": 1338,
    "eloRank": 121,
@@ -3721,7 +3721,7 @@
     "life": 2024,
     "forest": 2024
    },
-   "gdp": 4.524,
+   "gdp": 4.745,
    "life": 73.8,
    "forest": 91.5,
    "capital": "Парамарибо",
