@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "sources": {
   "restcountries": {
    "ok": false,
@@ -912,7 +912,7 @@
    "wikiEn": "South_Africa",
    "wiki": {
     "ru": "Южно-Африканская Республика — государство на юге Африки. На севере граничит с Намибией, Ботсваной и Зимбабве, на северо-востоке — с Мозамбиком и Эсватини. Внутри территории ЮАР находится государство-анклав Лесото.",
-    "en": "South Africa, officially the Republic of South Africa, is the southernmost country in Africa."
+    "en": "South Africa, officially the Republic of South Africa and colloquially known as Mzansi, is the southernmost country in Africa."
    },
    "elo": 1593,
    "eloRank": 64,
@@ -1616,7 +1616,7 @@
     "ru": "Черногория — государство в Юго-Восточной Европе, на Балканском полуострове. На юго-западе омывается Адриатическим морем.",
     "en": "Montenegro is a country in Southeastern Europe, on the Balkan Peninsula. Its 25 municipalities have a total population of 633,158 people in an area of 13,883 km2."
    },
-   "elo": 1525,
+   "elo": 1526,
    "eloRank": 76,
    "lat": 42.441,
    "lng": 19.263
@@ -2694,7 +2694,7 @@
    "wikiEn": "Turkmenistan",
    "wiki": {
     "ru": "Туркменистан, также Туркмения — государство в юго-западной части Центральной Азии, столицей и крупнейшим городом которого является Ашхабад.",
-    "en": "Turkmenistan, formerly known as Turkmenia, is a landlocked country in Central Asia, bordered by Kazakhstan and Uzbekistan to the north, Afghanistan to the southeast, Iran to the south and southwest, and the Caspian Sea to the west."
+    "en": "Turkmenistan, historically also known as Turkmenia, is a landlocked country in Central Asia, bordered by Kazakhstan and Uzbekistan to the north, Afghanistan to the southeast, Iran to the south and southwest, and the Caspian Sea to the west."
    },
    "elo": 1209,
    "eloRank": 156,
@@ -2746,7 +2746,7 @@
    "wikiEn": "Uzbekistan",
    "wiki": {
     "ru": "Узбекистан, официальное название — Республика Узбекистан — государство, расположенное в центральной части Средней Азии. Является нейтральным государством. Площадь — 448 924 км².",
-    "en": "Uzbekistan, officially the Republic of Uzbekistan, is a country located in Central Asia. It is one of two doubly landlocked countries in the world, the other being Liechtenstein."
+    "en": "Uzbekistan, officially the Republic of Uzbekistan, is a doubly landlocked country in Central Asia."
    },
    "elo": 1645,
    "eloRank": 57,
@@ -2790,7 +2790,7 @@
    "gdp": 17.2,
    "life": 69.2,
    "forest": 1.8,
-   "capital": "Восточный Иерусалим",
+   "capital": "Рамалла",
    "peak": 1026,
    "peakRu": "",
    "peakEn": "Mount Nabi Yunis",
@@ -2802,8 +2802,8 @@
    },
    "elo": 1493,
    "eloRank": 83,
-   "lat": 31.783,
-   "lng": 35.234
+   "lat": 31.897,
+   "lng": 35.202
   },
   "fj": {
    "pop": 0.9332,
@@ -2850,7 +2850,7 @@
    "wikiEn": "Kiribati",
    "wiki": {
     "ru": "Кирибати, официальное название — Республика Кирибати — тихоокеанское государство, расположенное в Микронезии и Полинезии.",
-    "en": "Kiribati, officially the Republic of Kiribati, is an island country in Oceania. It consists of 33 atolls and coral islands with a total area of 811 km2, dispersed over 3."
+    "en": "Kiribati, officially the Republic of Kiribati, is an island country in Oceania."
    },
    "elo": 544,
    "eloRank": 238,
@@ -2904,7 +2904,7 @@
     "ru": "Федеративные Штаты Микронезии, иногда просто Микронезия — государство в Океании, расположенное на Каролинских островах, к северу от берегов Новой Гвинеи, в Микронезии.",
     "en": "The Federated States of Micronesia, or simply Micronesia, is an island country in Micronesia, a region of Oceania."
    },
-   "elo": 564,
+   "elo": 563,
    "eloRank": 235,
    "lat": 6.918,
    "lng": 158.185
@@ -2928,7 +2928,7 @@
    "wikiEn": "Nauru",
    "wiki": {
     "ru": "Науру, официально — Наоэро, официальное название — Республика Наоэро, — островное государство в Микронезии, в западной части Тихого океана.",
-    "en": "Nauru, also referred to in English by its native name Naoero and officially as the Republic of Naoero, is an island country in Oceania, in the South Pacific Ocean."
+    "en": "Nauru or Naoero officially the Republic of Naoero, is an island country in Oceania, in the South Pacific Ocean."
    },
    "lat": -0.548,
    "lng": 166.921
@@ -3370,8 +3370,8 @@
     "ru": "Гватемала, официальное название — Республика Гватемала — государство в Центральной Америке. Граничит с Сальвадором на юго-западе, Гондурасом на юге, Белизом на северо-востоке и Мексикой на севере.",
     "en": "Guatemala, officially the Republic of Guatemala, is a country in northern Central America. It is bordered to the north and west by Mexico, to the northeast by Belize, to the east by Honduras, and to the southeast by El Salvador."
    },
-   "elo": 1502,
-   "eloRank": 81,
+   "elo": 1501,
+   "eloRank": 82,
    "lat": 14.642,
    "lng": -90.513
   },
@@ -3732,7 +3732,7 @@
    "wikiEn": "Suriname",
    "wiki": {
     "ru": "Суринам, официальное название — Республика Суринам, ранее также неофициально известна как Нидерландская Гвиана — государство на северо-востоке Южной Америки.",
-    "en": "Suriname, officially the Republic of Suriname, is a country on the northern coast of South America, also considered part of the Caribbean region."
+    "en": "Suriname, officially the Republic of Suriname, is a country in northern South America, also considered part of the Caribbean region."
    },
    "elo": 1459,
    "eloRank": 88,
